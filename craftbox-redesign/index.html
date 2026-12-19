@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CraftBox — Convert, anything. Right in your browser.</title>
+<meta name="description" content="Convert images, PDFs, CSV and JSON in your browser. No account, no upload. Your files stay on your device.">
+<meta name="theme-color" content="#E5F0F8">
+
+<!-- Display, text and mono. font-display: swap is part of the URL. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" id="brand-logo" href="#/" aria-label="CraftBox home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="30" height="30" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false">
+            <defs>
+              <linearGradient id="navTop" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.94"/>
+                <stop offset="100%" stop-color="#D9E8F5" stop-opacity="0.64"/>
+              </linearGradient>
+              <linearGradient id="navLeft" x1="0%" y1="0%" x2="30%" y2="100%">
+                <stop offset="0%" stop-color="#DEECF8" stop-opacity="0.74"/>
+                <stop offset="100%" stop-color="#B2CEE5" stop-opacity="0.48"/>
+              </linearGradient>
+              <linearGradient id="navRight" x1="0%" y1="0%" x2="60%" y2="100%">
+                <stop offset="0%" stop-color="#CBE1F2" stop-opacity="0.70"/>
+                <stop offset="100%" stop-color="#A3C2DD" stop-opacity="0.44"/>
+              </linearGradient>
+            </defs>
+            <path d="M16 4.5 26.5 9.8 16 15.1 5.5 9.8Z" fill="url(#navTop)" stroke="#FFFFFF" stroke-width="1" stroke-linejoin="round"/>
+            <path d="M5.5 9.8 16 15.1V26.5L5.5 21.2Z" fill="url(#navLeft)" stroke="#FFFFFF" stroke-opacity="0.92" stroke-width="1" stroke-linejoin="round"/>
+            <path d="M16 15.1 26.5 9.8v11.4L16 26.5Z" fill="url(#navRight)" stroke="#FFFFFF" stroke-opacity="0.92" stroke-width="1" stroke-linejoin="round"/>
+            <path d="M16 15.1v11.4" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="1.1" stroke-linecap="round"/>
+            <path d="M16 8.2 19.2 9.8 16 11.4 12.8 9.8Z" fill="#34434D" fill-opacity="0.22"/>
+            <path d="M16 4.5 26.5 9.8 16 15.1 5.5 9.8Z" fill="none" stroke="#D9E8F5" stroke-opacity="0.6" stroke-width="0.8"/>
+          </svg>
+        </span>
+        <span class="brand-word" id="brand-name">CraftBox</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a class="nav-link" href="#/" data-nav="home">Home</a>
+        <a class="nav-link" href="#/tools" data-nav="tools">All Tools</a>
+      </nav>
+
+      <span class="nav-privacy" role="note" aria-label="Files stay on your device">
+        <span class="nav-privacy-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+            <path d="M12 3 5 6v5c0 4.4 3 8 7 10 4-2 7-5.6 7-10V6z"></path>
+            <path d="m9 12 2 2 4-4"></path>
+          </svg>
+        </span>
+        <span class="nav-privacy-text">Stays on device</span>
+      </span>
+    </div>
+  </header>
+
+  <main id="app" class="page">
+    <noscript>
+      <div class="home">
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Private file tools</p>
+            <h1>
+              <span class="hero-line">Convert, anything.</span>
+              <span class="hero-line hero-line--accent">Right in your browser.</span>
+            </h1>
+            <p class="hero-sub">Convert images, PDFs and data files without an account or an upload. Your files stay on this device.</p>
+          </div>
+        </section>
+        <section class="tools-section">
+          <h2 class="section-title">All Tools</h2>
+          <ul>
+            <li><strong>Images</strong> — Convert and edit images: Image to PDF, Image Converter, Image Compressor, Crop Image, Resize Image, Rotate Image, Brighten &amp; Adjust, Remove Photo Info</li>
+            <li><strong>PDF</strong> — Organize and edit PDFs: PDF to Images, Merge PDFs, Compress PDF, Split PDF, Rotate Pages, Extract Pages, Unlock PDF</li>
+            <li><strong>Data</strong> — Convert CSV and JSON: CSV to JSON, JSON to CSV</li>
+          </ul>
+          <p class="hero-sub">Enable JavaScript to use CraftBox. Everything runs privately in your browser.</p>
+        </section>
+      </div>
+    </noscript>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <input id="file-input" type="file" hidden>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
